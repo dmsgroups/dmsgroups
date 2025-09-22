@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DMS Groups - Leading global exporter and manufacturer of pharmaceutical products including nephrology drugs, oncology medicines, and contrast media.">
+  <meta name="keywords" content="DMS Groups, pharmaceutical exporter, nephrology drugs, oncology drugs, contrast media manufacturer, pharma solutions">
+  <title>DMS Groups - Pharma Exporters & Manufacturers</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Reset */
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Roboto', sans-serif; }
+    body { background:#f4f6f9; color:#333; scroll-behavior:smooth; }
+
+    /* Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      background:#343a40;
+      display:flex;
+      justify-content:center;
+      padding:1rem;
+      z-index:1000;
+      box-shadow:0 4px 6px rgba(0,0,0,0.1);
+    }
+    nav a {
+      color:#fff;
+      margin:0 1rem;
+      padding:0.5rem 1rem;
+      border-radius:5px;
+      transition:0.3s;
+    }
+    nav a:hover { background:#0d6efd; }
+
+    /* Hero Section */
+    header {
+      background: url('https://images.unsplash.com/photo-1588776814546-1f23a472fba4?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+      color:#fff;
+      text-align:center;
+      padding:6rem 1rem;
+      position: relative;
+    }
+    header::after {
+      content:'';
+      position:absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background:rgba(13,110,253,0.6);
+      z-index:0;
+    }
+    header h1, header p, .cta-button { position: relative; z-index:1; }
+    header h1 { font-size:3rem; margin-bottom:1rem; }
+    header p { font-size:1.2rem; max-width:700px; margin:0 auto; }
+    .cta-button {
+      display:inline-block;
+      margin-top:2rem;
+      background:#fff;
+      color:#0d6efd;
+      padding:0.8rem 2rem;
+      border-radius:50px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .cta-button:hover { background:#e6e6e6; }
+
+    /* Sections */
+    section { max-width:1100px; margin:4rem auto; padding:0 1rem; }
+    section h2 {
+      font-size:2.2rem;
+      color:#0d6efd;
+      text-align:center;
+      margin-bottom:1rem;
+      position:relative;
+    }
+    section h2::after {
+      content:'';
+      display:block;
+      width:60px;
+      height:4px;
+      background:#0d6efd;
+      margin:0.5rem auto 0;
+      border-radius:2px;
+    }
+    section p { text-align:center; font-size:1.1rem; margin-bottom:3rem; line-height:1.6; }
+
+    /* Cards */
+    .cards {
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+      gap:2rem;
+    }
+    .card {
+      background:#fff;
+      border-radius:15px;
+      padding:2rem 1.5rem;
+      text-align:center;
+      box-shadow:0 15px 35px rgba(0,0,0,0.1);
+      transform:translateY(0);
+      transition: transform 0.5s, box-shadow 0.5s;
+    }
+    .card:hover {
+      transform:translateY(-15px);
+      box-shadow:0 25px 50px rgba(0,0,0,0.15);
+    }
+    .card h3 { color:#0d6efd; margin-bottom:1rem; }
+    .card p { font-size:1rem; margin-bottom:1.5rem; }
+    .card a {
+      color:#fff;
+      background:#0d6efd;
+      padding:0.5rem 1.5rem;
+      border-radius:30px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .card a:hover { background:#0056b3; }
+
+    /* Footer */
+    footer {
+      text-align:center;
+      padding:2rem 1rem;
+      background:#343a40;
+      color:#fff;
+      margin-top:4rem;
+    }
+
+    /* Scroll Animation */
+    .fade-up {
+      opacity:0;
+      transform:translateY(30px);
+      transition: all 0.8s ease-in-out;
+    }
+    .fade-up.visible {
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      header h1 { font-size:2.2rem; }
+      section h2 { font-size:1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="https://dmsgroupsexport.com" target="_blank">DMS Groups</a>
+    <a href="https://dmsgroupsexport.com/us/nephrology-drugs-exporter/" target="_blank">Nephrology Drugs</a>
+    <a href="https://dmsgroupsexport.com/us/exporter-of-oncology-drugs/" target="_blank">Oncology Drugs</a>
+    <a href="https://dmsgroupsexport.com/us/top-10-contrast-media-manufacturing-companies/" target="_blank">Contrast Media</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>DMS Groups</h1>
+    <p>Leading global exporter and manufacturer of pharmaceutical products including nephrology drugs, oncology medicines, and contrast media. Delivering reliable healthcare solutions worldwide.</p>
+    <a class="cta-button" href="https://dmsgroupsexport.com" target="_blank">Visit DMS Groups</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="fade-up">
+    <h2>About Us</h2>
+    <p>DMS Groups is committed to providing safe, effective, and high-quality pharmaceutical products globally. We specialize in <a href="https://dmsgroupsexport.com/us/nephrology-drugs-exporter/" target="_blank">nephrology drugs</a>, <a href="https://dmsgroupsexport.com/us/exporter-of-oncology-drugs/" target="_blank">oncology medicines</a>, and <a href="https://dmsgroupsexport.com/us/top-10-contrast-media-manufacturing-companies/" target="_blank">contrast media</a>. Innovation, compliance, and quality are at the heart of everything we do.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="fade-up">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Pharma Export</h3>
+        <p>Delivering top-quality pharmaceutical products worldwide with timely logistics and compliance.</p>
+        <a href="https://dmsgroupsexport.com" target="_blank">Learn More</a>
+      </div>
+      <div class="card">
+        <h3>Nephrology Drugs</h3>
+        <p>Specialized nephrology medicines manufactured under strict quality standards.</p>
+        <a href="https://dmsgroupsexport.com/us/nephrology-drugs-exporter/" target="_blank">Learn More</a>
+      </div>
+      <div class="card">
+        <h3>Oncology Drugs</h3>
+        <p>Reliable oncology medicines delivered safely to healthcare providers worldwide.</p>
+        <a href="https://dmsgroupsexport.com/us/exporter-of-oncology-drugs/" target="_blank">Learn More</a>
+      </div>
+      <div class="card">
+        <h3>Contrast Media</h3>
+        <p>High-quality contrast media solutions trusted by hospitals and diagnostic centers globally.</p>
+        <a href="https://dmsgroupsexport.com/us/top-10-contrast-media-manufacturing-companies/" target="_blank">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 DMS Groups | Trusted Pharma Exporter & Manufacturer
+  </footer>
+
+  <!-- Scroll Animation Script -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
